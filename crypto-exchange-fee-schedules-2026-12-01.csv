@@ -1,0 +1,299 @@
+row_id,exchange,section,item,measure,value,exchange_source_url,verified_on,cryptsy_page
+1,Binance.US,Trading Fee Summary,"Maker fee (Tier 0 pairs, e.g. BTC/USD, ETH/USD)",Amount,0%,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+2,Binance.US,Trading Fee Summary,Taker fee (Tier 0 pairs),Amount,0.01%,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+3,Binance.US,Trading Fee Summary,Maker/taker fee (Tier I pairs),Amount,"Volume-based, tiered by 30-day volume",https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+4,Binance.US,Trading Fee Summary,BNB payment discount,Amount,5% off trading fees,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+5,Binance.US,Trading Fee Summary,Subscription or minimum volume required,Amount,None,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+6,Binance.US,Deposit and Withdrawal Fee Summary,ACH deposit,Amount,Free,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+7,Binance.US,Deposit and Withdrawal Fee Summary,ACH withdrawal,Amount,Free,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+8,Binance.US,Deposit and Withdrawal Fee Summary,Wire deposit,Amount,$0 (your bank may charge its own fee),https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+9,Binance.US,Deposit and Withdrawal Fee Summary,Wire withdrawal,Amount,"$25 flat, plus any fee your own bank charges",https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+10,Binance.US,Deposit and Withdrawal Fee Summary,Debit/credit card deposit,Amount,3.99%,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+11,Binance.US,Deposit and Withdrawal Fee Summary,Crypto deposit,Amount,Free (network fee only),https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+13,Binance.US,Deposit and Withdrawal Fee Summary,ETH/ERC-20 withdrawal,Amount,"Dynamic, tied to live network gas costs",https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+14,Bitfinex,How Bitfinex’s Trading Fees Work,Spot trading,Maker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+15,Bitfinex,How Bitfinex’s Trading Fees Work,Spot trading,Taker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+16,Bitfinex,How Bitfinex’s Trading Fees Work,Margin trading,Maker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+17,Bitfinex,How Bitfinex’s Trading Fees Work,Margin trading,Taker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+18,Bitfinex,How Bitfinex’s Trading Fees Work,Derivatives trading,Maker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+19,Bitfinex,How Bitfinex’s Trading Fees Work,Derivatives trading,Taker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+20,Bitfinex,How Bitfinex’s Trading Fees Work,OTC trading,Maker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+21,Bitfinex,How Bitfinex’s Trading Fees Work,OTC trading,Taker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+22,Bitfinex,Bitfinex Deposit Fees,Crypto deposits,Bitfinex Fee,Free,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+23,Bitfinex,Bitfinex Deposit Fees,Fiat bank wire,Bitfinex Fee,"0.1%, $60 minimum",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+24,Bitfinex,Bitfinex Deposit Fees,OpenPayd EUR deposit,Bitfinex Fee,"5 EUR per transaction for transfers of 10,000 EUR or less; 0.100% of transfer amount above 10,000 EUR",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+25,Bitfinex,Bitfinex Deposit Fees,OpenPayd GBP deposit,Bitfinex Fee,"5 GBP per transaction for transfers of 10,000 GBP or less; 0.100% of transfer amount above 10,000 GBP",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+26,Bitfinex,Bitfinex Deposit Fees,OpenPayd USD deposit,Bitfinex Fee,"0.1%, $30 minimum",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+27,Bitfinex,Bitfinex Withdrawal Fees,Spot maker and taker fee,Amount,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+28,Bitfinex,Bitfinex Withdrawal Fees,Margin maker and taker fee,Amount,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+29,Bitfinex,Bitfinex Withdrawal Fees,Derivatives maker and taker fee,Amount,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+30,Bitfinex,Bitfinex Withdrawal Fees,Crypto deposits,Amount,Free,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+31,Bitfinex,Bitfinex Withdrawal Fees,BTC withdrawal,Amount,0.00006 BTC,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+32,Bitfinex,Bitfinex Withdrawal Fees,Selected crypto withdrawals,Amount,"Free on some assets, including DOGE, DOT and BCH",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+33,Bitfinex,Bitfinex Withdrawal Fees,Fiat wire deposit,Amount,"0.1%, $60 minimum",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+34,Bitfinex,Bitfinex Withdrawal Fees,Fiat wire withdrawal,Amount,"0.100% (Min 100, USD/Euro)",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+35,Bitfinex,Where Bitfinex Still Charges: Funding and Borrowing,"Spot, margin and derivatives trades",Bitfinex charge,"Zero maker, zero taker",https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+36,Bitfinex,Where Bitfinex Still Charges: Funding and Borrowing,OTC desk trades,Bitfinex charge,Zero,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+37,Bitfinex,Where Bitfinex Still Charges: Funding and Borrowing,Margin funding provided (lender),Bitfinex charge,15% of the interest earned,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+38,Bitfinex,Where Bitfinex Still Charges: Funding and Borrowing,Margin funding via hidden offer (lender),Bitfinex charge,18% of the interest earned,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+39,Bitfinex,Where Bitfinex Still Charges: Funding and Borrowing,Bitfinex Borrow (borrower),Bitfinex charge,Zero,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
+40,Bitget,How Bitget’s Trading Fees Work,Base spot tier,Requirement or Scope,Standard account,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+41,Bitget,How Bitget’s Trading Fees Work,Base spot tier,Maker Fee,0.10%,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+42,Bitget,How Bitget’s Trading Fees Work,Base spot tier,Taker Fee,0.10%,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+43,Bitget,How Bitget’s Trading Fees Work,Spot with BGB fee payment,Requirement or Scope,BGB held and spot-fee payment enabled,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+44,Bitget,How Bitget’s Trading Fees Work,Spot with BGB fee payment,Maker Fee,20% discount on eligible spot fees,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+45,Bitget,How Bitget’s Trading Fees Work,Spot with BGB fee payment,Taker Fee,20% discount on eligible spot fees,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+46,Bitget,How Bitget’s Trading Fees Work,VIP 1,Requirement or Scope,"500,000 USDT 30D spot volume, 30,000 USDT balance, or 14,640 BGB 30D balance",https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+47,Bitget,How Bitget’s Trading Fees Work,VIP 1,Maker Fee,Discounted by tier,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+48,Bitget,How Bitget’s Trading Fees Work,VIP 1,Taker Fee,Discounted by tier,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+49,Bitget,How Bitget’s Trading Fees Work,Top VIP tier,Requirement or Scope,Highest published VIP level,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+50,Bitget,How Bitget’s Trading Fees Work,Top VIP tier,Maker Fee,As low as 0%,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+51,Bitget,How Bitget’s Trading Fees Work,Top VIP tier,Taker Fee,As low as 0.03%,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+53,Bitget,How Bitget’s Trading Fees Work,USDT perpetual futures,Maker Fee,0.020%,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+54,Bitget,How Bitget’s Trading Fees Work,USDT perpetual futures,Taker Fee,0.060%,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+56,Bitget,How Bitget’s Trading Fees Work,Futures with BGB,Maker Fee,0.020% at standard tier,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+57,Bitget,How Bitget’s Trading Fees Work,Futures with BGB,Taker Fee,0.060% at standard tier,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+58,Bitget,Bitget Withdrawal Fees,"Spot trading, base tier",Amount,0.10% maker and 0.10% taker,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+59,Bitget,Bitget Withdrawal Fees,"USDT perpetual futures, base tier",Amount,0.020% maker and 0.060% taker,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+60,Bitget,Bitget Withdrawal Fees,VIP 1 entry,Amount,"500,000 USDT 30D spot volume, 30,000 USDT balance, or 14,640 BGB 30D balance",https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+61,Bitget,Bitget Withdrawal Fees,Top VIP tier,Amount,As low as 0% maker and 0.03% taker,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+62,Bitget,Bitget Withdrawal Fees,BGB discount,Amount,20% discount on eligible spot fees only,https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+63,Bitget,Bitget Withdrawal Fees,"10,000 dollar spot trade, VIP 0 with BGB",Amount,8 dollars (0.08%),https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+64,Bitget,Bitget Withdrawal Fees,USDT withdrawal examples,Amount,"1.5 USDT on TRC20, 0.01 USDT on BEP20, same regardless of VIP tier",https://www.bitget.com/fee,2026-12-01,https://cryptsy.com/bitget-fees/
+65,Bitrue,How Bitrue’s Spot Trading Fees Work,"BTC, ETH and USDT pairs",Fee per trade,0.098%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+66,Bitrue,How Bitrue’s Spot Trading Fees Work,"BTC, ETH and USDT pairs",Paying in BTR (20% off),0.0784%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+67,Bitrue,How Bitrue’s Spot Trading Fees Work,"XRP/BTC, XRP/USDT, XRP/ETH",Fee per trade,0.196%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+68,Bitrue,How Bitrue’s Spot Trading Fees Work,"XRP/BTC, XRP/USDT, XRP/ETH",Paying in BTR (20% off),0.1568%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+69,Bitrue,How Bitrue’s Spot Trading Fees Work,Other XRP pairs,Fee per trade,0.280%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+70,Bitrue,How Bitrue’s Spot Trading Fees Work,Other XRP pairs,Paying in BTR (20% off),0.224%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+71,Bitrue,Bitrue Futures Fees,USDT-margined pairs,Maker,0.02%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+72,Bitrue,Bitrue Futures Fees,USDT-margined pairs,Taker,0.06%,https://support.bitrue.com/hc/en-001/articles/360045151354-Trading-Fees-on-Bitrue,2026-12-01,https://cryptsy.com/bitrue-fees/
+114,Coinbase,Staking Fees and Commissions,ETH,Standard Commission,35%,https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees,2026-12-01,https://cryptsy.com/coinbase-fees/
+115,Coinbase,Staking Fees and Commissions,"SOL, ADA, DOT, ATOM, AVAX, XTZ, and most other supported assets",Standard Commission,35%,https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees,2026-12-01,https://cryptsy.com/coinbase-fees/
+120,Crypto.com,SEPA Transfers (EU Users),ACH (USD),Fee,"$0 Crypto.com fee, bank fees may apply",https://help.crypto.com/en/articles/12291079-us-retail-users-usd-cash-deposit-and-withdrawal-via-ach-bank-transfer-exchange,2026-12-01,https://cryptsy.com/crypto-com-withdrawal-fees/
+124,Crypto.com,SEPA Transfers (EU Users),USD withdrawals over $1M in 30 days,Fee,"0.05% on the amount above $1M (effective May 1, 2026)",https://help.crypto.com/en/articles/14817570-usd-withdrawal-charges,2026-12-01,https://cryptsy.com/crypto-com-withdrawal-fees/
+125,eToro,How eToro’s Crypto Fees Actually Work,Buy crypto,Approximate Cost,"1% (Bronze, Silver, Gold)",https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+126,eToro,How eToro’s Crypto Fees Actually Work,Sell crypto,Approximate Cost,"1% (Bronze, Silver, Gold)",https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+127,eToro,How eToro’s Crypto Fees Actually Work,Transfer to eToro Money wallet,Approximate Cost,2%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+128,eToro,How eToro’s Crypto Fees Actually Work,Buy plus wallet transfer,Approximate Cost,About 3%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+129,eToro,eToro Club Tiers and Crypto Fees,$0 to $10K,"Bronze, Silver, Gold",1.00%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+130,eToro,eToro Club Tiers and Crypto Fees,$0 to $10K,Platinum,0.95%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+131,eToro,eToro Club Tiers and Crypto Fees,$0 to $10K,Platinum+,0.90%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+132,eToro,eToro Club Tiers and Crypto Fees,$0 to $10K,Diamond,0.85%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+133,eToro,eToro Club Tiers and Crypto Fees,$10K to $100K,"Bronze, Silver, Gold",1.00%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+134,eToro,eToro Club Tiers and Crypto Fees,$10K to $100K,Platinum,0.90%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+135,eToro,eToro Club Tiers and Crypto Fees,$10K to $100K,Platinum+,0.85%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+136,eToro,eToro Club Tiers and Crypto Fees,$10K to $100K,Diamond,0.80%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+137,eToro,eToro Club Tiers and Crypto Fees,$100K to $250K,"Bronze, Silver, Gold",1.00%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+138,eToro,eToro Club Tiers and Crypto Fees,$100K to $250K,Platinum,0.85%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+139,eToro,eToro Club Tiers and Crypto Fees,$100K to $250K,Platinum+,0.80%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+140,eToro,eToro Club Tiers and Crypto Fees,$100K to $250K,Diamond,0.75%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+141,eToro,eToro Club Tiers and Crypto Fees,$250K to $1M,"Bronze, Silver, Gold",1.00%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+142,eToro,eToro Club Tiers and Crypto Fees,$250K to $1M,Platinum,0.80%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+143,eToro,eToro Club Tiers and Crypto Fees,$250K to $1M,Platinum+,0.75%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+144,eToro,eToro Club Tiers and Crypto Fees,$250K to $1M,Diamond,0.70%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+145,eToro,eToro Club Tiers and Crypto Fees,$1M to $10M,"Bronze, Silver, Gold",1.00%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+146,eToro,eToro Club Tiers and Crypto Fees,$1M to $10M,Platinum,0.70%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+147,eToro,eToro Club Tiers and Crypto Fees,$1M to $10M,Platinum+,0.50%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+148,eToro,eToro Club Tiers and Crypto Fees,$1M to $10M,Diamond,0.30%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+149,eToro,eToro Club Tiers and Crypto Fees,$10M+,"Bronze, Silver, Gold",1.00%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+150,eToro,eToro Club Tiers and Crypto Fees,$10M+,Platinum,0.10%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+151,eToro,eToro Club Tiers and Crypto Fees,$10M+,Platinum+,0.10%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+152,eToro,eToro Club Tiers and Crypto Fees,$10M+,Diamond,0.10%,https://www.etoro.com/trading/fees/,2026-12-01,https://cryptsy.com/etoro-fees/
+181,Gemini,Wire Transfers,"Crypto (BTC, ETH, others)",Fee,"Network fee only, no Gemini markup",https://www.gemini.com/fees/transfer-fee-schedule,2026-12-01,https://cryptsy.com/gemini-withdrawal-fees/
+182,Gemini,Wire Transfers,ACH bank transfer,Fee,Free,https://www.gemini.com/fees/transfer-fee-schedule,2026-12-01,https://cryptsy.com/gemini-withdrawal-fees/
+183,Gemini,Wire Transfers,USD wire transfer,Fee,$25 flat,https://www.gemini.com/fees/transfer-fee-schedule,2026-12-01,https://cryptsy.com/gemini-withdrawal-fees/
+184,Gemini,Wire Transfers,Non-USD wire transfer,Fee,No Gemini fee (currency-specific charges may apply),https://www.gemini.com/fees/transfer-fee-schedule,2026-12-01,https://cryptsy.com/gemini-withdrawal-fees/
+185,Gemini,Wire Transfers,Gemini Custody to Gemini Exchange,Fee,$125 per transfer,https://www.gemini.com/fees/transfer-fee-schedule,2026-12-01,https://cryptsy.com/gemini-withdrawal-fees/
+186,Gemini,Wire Transfers,Gemini Exchange to Gemini Custody,Fee,Free,https://www.gemini.com/fees/transfer-fee-schedule,2026-12-01,https://cryptsy.com/gemini-withdrawal-fees/
+187,HTX,How HTX’s Trading Fees Work,Standard,Typical Requirement,Entry-level account,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+188,HTX,How HTX’s Trading Fees Work,Standard,Spot Maker Fee,0.20%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+189,HTX,How HTX’s Trading Fees Work,Standard,Spot Taker Fee,0.20%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+190,HTX,How HTX’s Trading Fees Work,Token discount,Typical Requirement,Pay eligible commission with HTX or TRX,https://www.htx.com/support/74964031768198/,2026-12-01,https://cryptsy.com/htx-fees/
+191,HTX,How HTX’s Trading Fees Work,Token discount,Spot Maker Fee,25% discount from eligible commission,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+192,HTX,How HTX’s Trading Fees Work,Token discount,Spot Taker Fee,25% discount from eligible commission,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+193,HTX,How HTX’s Trading Fees Work,Prime 1,Typical Requirement,"$30,000 30-day volume or $5,000 held in prior 24 hours",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+194,HTX,How HTX’s Trading Fees Work,Prime 1,Spot Maker Fee,0.16%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+195,HTX,How HTX’s Trading Fees Work,Prime 1,Spot Taker Fee,0.17%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+197,HTX,How HTX’s Trading Fees Work,Higher Prime tiers,Spot Maker Fee,Below 0.08% at higher thresholds,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+198,HTX,How HTX’s Trading Fees Work,Higher Prime tiers,Spot Taker Fee,Progressively reduced,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+199,HTX,How HTX’s Trading Fees Work,Standard perpetual futures,Maker Fee,0.02%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+200,HTX,How HTX’s Trading Fees Work,Standard perpetual futures,Taker Fee,0.06%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+201,HTX,How HTX’s Trading Fees Work,Prime 1 perpetual futures,Maker Fee,0.018%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+202,HTX,How HTX’s Trading Fees Work,Prime 1 perpetual futures,Taker Fee,0.055%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+203,HTX,HTX Withdrawal Fees,"Spot maker fee, standard tier",Amount,0.20%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+204,HTX,HTX Withdrawal Fees,"Spot taker fee, standard tier",Amount,0.20%,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+205,HTX,HTX Withdrawal Fees,Spot Prime 1 maker and taker,Amount,0.16% maker and 0.17% taker,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+206,HTX,HTX Withdrawal Fees,"Perpetual futures, standard tier",Amount,0.02% maker and 0.06% taker,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+207,HTX,HTX Withdrawal Fees,"Perpetual futures, Prime 1",Amount,0.018% maker and 0.055% taker,https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+210,HTX,How to Reach a Higher HTX Prime Level,Prime 0,30-day spot volume,"Under 30,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+211,HTX,How to Reach a Higher HTX Prime Level,Prime 0,30-day futures volume,"Under 300,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+212,HTX,How to Reach a Higher HTX Prime Level,Prime 0,Total assets,"Under 5,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+213,HTX,How to Reach a Higher HTX Prime Level,Prime 0,HTX token assets,"Under 1,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+214,HTX,How to Reach a Higher HTX Prime Level,Prime 1,30-day spot volume,"30,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+215,HTX,How to Reach a Higher HTX Prime Level,Prime 1,30-day futures volume,"300,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+216,HTX,How to Reach a Higher HTX Prime Level,Prime 1,Total assets,"5,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+217,HTX,How to Reach a Higher HTX Prime Level,Prime 1,HTX token assets,"1,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+218,HTX,How to Reach a Higher HTX Prime Level,Prime 2,30-day spot volume,"120,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+219,HTX,How to Reach a Higher HTX Prime Level,Prime 2,30-day futures volume,"5,000,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+220,HTX,How to Reach a Higher HTX Prime Level,Prime 2,Total assets,"20,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+221,HTX,How to Reach a Higher HTX Prime Level,Prime 2,HTX token assets,"4,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+222,HTX,How to Reach a Higher HTX Prime Level,Prime 3,30-day spot volume,"600,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+223,HTX,How to Reach a Higher HTX Prime Level,Prime 3,30-day futures volume,"10,000,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+224,HTX,How to Reach a Higher HTX Prime Level,Prime 3,Total assets,"60,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+225,HTX,How to Reach a Higher HTX Prime Level,Prime 3,HTX token assets,"12,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+226,HTX,How to Reach a Higher HTX Prime Level,Prime 4,30-day spot volume,"3,000,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+227,HTX,How to Reach a Higher HTX Prime Level,Prime 4,30-day futures volume,"20,000,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+228,HTX,How to Reach a Higher HTX Prime Level,Prime 4,Total assets,"100,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+229,HTX,How to Reach a Higher HTX Prime Level,Prime 4,HTX token assets,"20,000 USDT",https://www.htx.com/fee/,2026-12-01,https://cryptsy.com/htx-fees/
+230,Kraken,How Kraken’s Trading Fees Work,"$0 to $2,499",Maker Fee,0.40%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+231,Kraken,How Kraken’s Trading Fees Work,"$0 to $2,499",Taker Fee,0.80%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+232,Kraken,How Kraken’s Trading Fees Work,"$2,500+",Maker Fee,0.30%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+233,Kraken,How Kraken’s Trading Fees Work,"$2,500+",Taker Fee,0.60%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+234,Kraken,How Kraken’s Trading Fees Work,"$10,000+",Maker Fee,0.22%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+235,Kraken,How Kraken’s Trading Fees Work,"$10,000+",Taker Fee,0.38%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+236,Kraken,How Kraken’s Trading Fees Work,"$25,000+",Maker Fee,0.20%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+237,Kraken,How Kraken’s Trading Fees Work,"$25,000+",Taker Fee,0.35%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+238,Kraken,How Kraken’s Trading Fees Work,"$50,000+",Maker Fee,0.15%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+239,Kraken,How Kraken’s Trading Fees Work,"$50,000+",Taker Fee,0.30%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+240,Kraken,How Kraken’s Trading Fees Work,"$100,000+",Maker Fee,0.12%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+241,Kraken,How Kraken’s Trading Fees Work,"$100,000+",Taker Fee,0.25%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+242,Kraken,How Kraken’s Trading Fees Work,"$250,000+",Maker Fee,0.10%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+243,Kraken,How Kraken’s Trading Fees Work,"$250,000+",Taker Fee,0.22%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+244,Kraken,How Kraken’s Trading Fees Work,"$10,000,000+",Maker Fee,0.00%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+245,Kraken,How Kraken’s Trading Fees Work,"$10,000,000+",Taker Fee,0.10%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+246,Kraken,How Kraken’s Trading Fees Work,"$500,000,000+ (top Pro tier)",Maker Fee,0.00%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+247,Kraken,How Kraken’s Trading Fees Work,"$500,000,000+ (top Pro tier)",Taker Fee,0.05%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+248,Kraken,Kraken Withdrawal Fees,Kraken Pro maker fee (base tier),Amount,0.40%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+249,Kraken,Kraken Withdrawal Fees,Kraken Pro taker fee (base tier),Amount,0.80%,https://www.kraken.com/pro/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+250,Kraken,Kraken Withdrawal Fees,Kraken Instant Buy/Sell,Amount,~1% plus spread,https://www.kraken.com/app/fees,2026-12-01,https://cryptsy.com/kraken-fees/
+251,Kraken,Kraken Withdrawal Fees,Crypto deposits,Amount,Free for most assets,https://support.kraken.com/articles/360000292886-cryptocurrency-deposit-fees-and-minimums,2026-12-01,https://cryptsy.com/kraken-fees/
+252,Kraken,Kraken Withdrawal Fees,ACH deposit/withdrawal (US),Amount,Free,https://support.kraken.com/articles/360000423043-cash-withdrawal-options-fees-minimums-and-processing-times-,2026-12-01,https://cryptsy.com/kraken-fees/
+253,Kraken,Kraken Withdrawal Fees,Wire withdrawal,Amount,"USD: FedWire $4, SWIFT $13",https://support.kraken.com/articles/360000423043-cash-withdrawal-options-fees-minimums-and-processing-times-,2026-12-01,https://cryptsy.com/kraken-fees/
+254,Kraken,Kraken Withdrawal Fees,BTC withdrawal,Amount,0.000015 BTC (min 0.000218 BTC),https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums,2026-12-01,https://cryptsy.com/kraken-fees/
+256,KuCoin,How KuCoin’s Trading Fees Work,"Class A, base level",Maker Fee,0.10%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+257,KuCoin,How KuCoin’s Trading Fees Work,"Class A, base level",Taker Fee,0.10%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+258,KuCoin,How KuCoin’s Trading Fees Work,"Class A, paying fees in KCS",Maker Fee,0.08%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+259,KuCoin,How KuCoin’s Trading Fees Work,"Class A, paying fees in KCS",Taker Fee,0.08%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+260,KuCoin,How KuCoin’s Trading Fees Work,"Class B, base level",Maker Fee,0.2%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+261,KuCoin,How KuCoin’s Trading Fees Work,"Class B, base level",Taker Fee,0.2%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+262,KuCoin,How KuCoin’s Trading Fees Work,"Class C, base level",Maker Fee,0.3%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+263,KuCoin,How KuCoin’s Trading Fees Work,"Class C, base level",Taker Fee,0.3%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+264,KuCoin,How KuCoin’s Trading Fees Work,"Class A, VIP 12 (top tier)",Maker Fee,0.00%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+265,KuCoin,How KuCoin’s Trading Fees Work,"Class A, VIP 12 (top tier)",Taker Fee,0.025%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+267,KuCoin,KuCoin Withdrawal Fees,USDT withdrawal (TRC-20),Amount,1.99 USDT,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+268,KuCoin,KuCoin Withdrawal Fees,USDT withdrawal (ERC-20),Amount,From 5.5 USDT,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+269,KuCoin,KuCoin Withdrawal Fees,EUR withdrawal (SEPA),Amount,1 EUR,https://www.kucoin.com/support/47497300093820,2026-12-01,https://cryptsy.com/kucoin-fees/
+271,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 5,Maker,0.035%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+272,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 5,Taker,0.055%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+273,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 6,Maker,0.025%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+274,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 6,Taker,0.05%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+275,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 7,Maker,0.015%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+276,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 7,Taker,0.042%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+277,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 8,Maker,0%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+278,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 8,Taker,0.042%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+279,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 9,Maker,0%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+280,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 9,Taker,0.04%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+281,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 10,Maker,0%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+282,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 10,Taker,0.03%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+283,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 11,Maker,0%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+284,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 11,Taker,0.028%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+285,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 12,Maker,0%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+286,KuCoin,KuCoin VIP Fees After the April 2026 Change,VIP 12,Taker,0.025%,https://www.kucoin.com/vip/privilege/fee,2026-12-01,https://cryptsy.com/kucoin-fees/
+287,MEXC,How MEXC’s Spot Trading Fees Work,Spot (standard),Maker,0.000%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+288,MEXC,How MEXC’s Spot Trading Fees Work,Spot (standard),Taker,0.050%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+289,MEXC,How MEXC’s Spot Trading Fees Work,Spot (fees paid in MX),Maker,0.000%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+290,MEXC,How MEXC’s Spot Trading Fees Work,Spot (fees paid in MX),Taker,0.040%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+291,MEXC,How MEXC’s Spot Trading Fees Work,Futures,Maker,0.000%~0.040%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+292,MEXC,How MEXC’s Spot Trading Fees Work,Futures,Taker,Varies by contract,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+293,MEXC,Which MEXC Pairs Have Different Rates?,"BTC/USDT, ETH/USDT, SOL/USDT",Maker,0%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+294,MEXC,Which MEXC Pairs Have Different Rates?,"BTC/USDT, ETH/USDT, SOL/USDT",Taker,0.05%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+295,MEXC,Which MEXC Pairs Have Different Rates?,"BTC/USDT, ETH/USDT, SOL/USDT",Taker with MX,0.04%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+296,MEXC,Which MEXC Pairs Have Different Rates?,XRP/USDT (0 Fees tag),Maker,0%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+297,MEXC,Which MEXC Pairs Have Different Rates?,XRP/USDT (0 Fees tag),Taker,0%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+298,MEXC,Which MEXC Pairs Have Different Rates?,XRP/USDT (0 Fees tag),Taker with MX,0%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+299,MEXC,Which MEXC Pairs Have Different Rates?,LUNA/USDT (Special Rate tag),Maker,0%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+300,MEXC,Which MEXC Pairs Have Different Rates?,LUNA/USDT (Special Rate tag),Taker,0.08%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+301,MEXC,Which MEXC Pairs Have Different Rates?,LUNA/USDT (Special Rate tag),Taker with MX,0.064%,https://www.mexc.com/fee,2026-12-01,https://cryptsy.com/mexc-fees/
+302,OKX,Regular Tiers (Lv1 to Lv5),Regular user,30-Day Volume or OKB Held,"Regular user: assets < 100,000 USD or 30-day volume < 1,000,000 USD",https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+303,OKX,Regular Tiers (Lv1 to Lv5),Regular user,Maker Fee,0.08%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+304,OKX,Regular Tiers (Lv1 to Lv5),Regular user,Taker Fee,0.10%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+317,OKX,VIP Tiers,VIP 1,30-Day Volume or Assets,"assets >= 100,000 USD or volume >= 1,000,000 USD",https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+318,OKX,VIP Tiers,VIP 1,Maker Fee,0.0675%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+319,OKX,VIP Tiers,VIP 1,Taker Fee,0.0800%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+320,OKX,VIP Tiers,VIP 3,30-Day Volume or Assets,"assets >= 2,000,000 USD or volume >= 10,000,000 USD",https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+321,OKX,VIP Tiers,VIP 3,Maker Fee,0.0550%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+322,OKX,VIP Tiers,VIP 3,Taker Fee,0.0650%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+323,OKX,VIP Tiers,VIP 5,30-Day Volume or Assets,"assets >= 20,000,000 USD or volume >= 100,000,000 USD",https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+324,OKX,VIP Tiers,VIP 5,Maker Fee,0.0250%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+325,OKX,VIP Tiers,VIP 5,Taker Fee,0.0350%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+326,OKX,VIP Tiers,VIP 7,30-Day Volume or Assets,"assets >= 100,000,000 USD or volume >= 500,000,000 USD",https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+327,OKX,VIP Tiers,VIP 7,Maker Fee,-0.0010%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+328,OKX,VIP Tiers,VIP 7,Taker Fee,0.0230%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+329,OKX,VIP Tiers,VIP 9,30-Day Volume or Assets,"assets >= 500,000,000 USD or volume >= 5,000,000,000 USD",https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+330,OKX,VIP Tiers,VIP 9,Maker Fee,-0.0050%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+331,OKX,VIP Tiers,VIP 9,Taker Fee,0.015%,https://www.okx.com/en-gb/fees,2026-12-01,https://cryptsy.com/okx-fees/
+333,OKX,Withdrawal Fees,BTC withdrawal (native network),Amount,"Roughly 0.00001 to 0.0004 BTC, network-dependent",https://www.okx.com/en-gb/fees/withdrawal-info,2026-12-01,https://cryptsy.com/okx-fees/
+334,OKX,Withdrawal Fees,ETH withdrawal (ERC-20),Amount,Roughly 0.00003 to 0.0001 ETH,https://www.okx.com/en-gb/fees/withdrawal-info,2026-12-01,https://cryptsy.com/okx-fees/
+335,OKX,Withdrawal Fees,"ETH withdrawal (Arbitrum, Base, Optimism)",Amount,"Under $0.10, often under $0.01 on Arbitrum",https://www.okx.com/en-gb/fees/withdrawal-info,2026-12-01,https://cryptsy.com/okx-fees/
+337,OKX,Withdrawal Fees,Account inactivity,Amount,None,https://www.okx.com/en-gb/help/trading-fee-rules-faq,2026-12-01,https://cryptsy.com/okx-fees/
+338,Poloniex,Poloniex Spot Fees by VIP Level,VIP 0,30-day spot volume,$0,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+339,Poloniex,Poloniex Spot Fees by VIP Level,VIP 0,TRX + HTX balance,$0,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+340,Poloniex,Poloniex Spot Fees by VIP Level,VIP 0,Maker / taker,0.2000% / 0.2000%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+341,Poloniex,Poloniex Spot Fees by VIP Level,VIP 0,With TRX or HTX deduction,0.1400% / 0.1400%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+342,Poloniex,Poloniex Spot Fees by VIP Level,VIP 1,30-day spot volume,"$10,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+343,Poloniex,Poloniex Spot Fees by VIP Level,VIP 1,TRX + HTX balance,"$1,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+344,Poloniex,Poloniex Spot Fees by VIP Level,VIP 1,Maker / taker,0.1150% / 0.1250%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+345,Poloniex,Poloniex Spot Fees by VIP Level,VIP 1,With TRX or HTX deduction,0.0805% / 0.0875%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+346,Poloniex,Poloniex Spot Fees by VIP Level,VIP 2,30-day spot volume,"$80,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+347,Poloniex,Poloniex Spot Fees by VIP Level,VIP 2,TRX + HTX balance,"$2,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+348,Poloniex,Poloniex Spot Fees by VIP Level,VIP 2,Maker / taker,0.1050% / 0.1200%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+349,Poloniex,Poloniex Spot Fees by VIP Level,VIP 2,With TRX or HTX deduction,0.0735% / 0.0840%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+350,Poloniex,Poloniex Spot Fees by VIP Level,VIP 3,30-day spot volume,"$500,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+351,Poloniex,Poloniex Spot Fees by VIP Level,VIP 3,TRX + HTX balance,"$4,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+352,Poloniex,Poloniex Spot Fees by VIP Level,VIP 3,Maker / taker,0.1000% / 0.1200%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+353,Poloniex,Poloniex Spot Fees by VIP Level,VIP 3,With TRX or HTX deduction,0.0700% / 0.0840%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+354,Poloniex,Poloniex Spot Fees by VIP Level,VIP 4,30-day spot volume,"$1,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+355,Poloniex,Poloniex Spot Fees by VIP Level,VIP 4,TRX + HTX balance,"$80,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+356,Poloniex,Poloniex Spot Fees by VIP Level,VIP 4,Maker / taker,0.0900% / 0.1200%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+357,Poloniex,Poloniex Spot Fees by VIP Level,VIP 4,With TRX or HTX deduction,0.0630% / 0.0840%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+358,Poloniex,Poloniex Spot Fees by VIP Level,VIP 5,30-day spot volume,"$2,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+359,Poloniex,Poloniex Spot Fees by VIP Level,VIP 5,TRX + HTX balance,"$120,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+360,Poloniex,Poloniex Spot Fees by VIP Level,VIP 5,Maker / taker,0.0700% / 0.1150%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+361,Poloniex,Poloniex Spot Fees by VIP Level,VIP 5,With TRX or HTX deduction,0.0490% / 0.0805%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+362,Poloniex,Poloniex Spot Fees by VIP Level,VIP 6,30-day spot volume,"$5,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+363,Poloniex,Poloniex Spot Fees by VIP Level,VIP 6,TRX + HTX balance,"$300,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+364,Poloniex,Poloniex Spot Fees by VIP Level,VIP 6,Maker / taker,0.0600% / 0.1150%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+365,Poloniex,Poloniex Spot Fees by VIP Level,VIP 6,With TRX or HTX deduction,0.0420% / 0.0805%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+366,Poloniex,Poloniex Spot Fees by VIP Level,VIP 7,30-day spot volume,"$10,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+367,Poloniex,Poloniex Spot Fees by VIP Level,VIP 7,TRX + HTX balance,"$2,400,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+368,Poloniex,Poloniex Spot Fees by VIP Level,VIP 7,Maker / taker,0.0500% / 0.1100%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+369,Poloniex,Poloniex Spot Fees by VIP Level,VIP 7,With TRX or HTX deduction,0.0350% / 0.0770%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+370,Poloniex,Poloniex Spot Fees by VIP Level,VIP 8,30-day spot volume,"$20,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+371,Poloniex,Poloniex Spot Fees by VIP Level,VIP 8,TRX + HTX balance,"$4,800,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+372,Poloniex,Poloniex Spot Fees by VIP Level,VIP 8,Maker / taker,0.0000% / 0.1000%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+373,Poloniex,Poloniex Spot Fees by VIP Level,VIP 8,With TRX or HTX deduction,0.0000% / 0.0700%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+374,Poloniex,Poloniex Spot Fees by VIP Level,VIP 9,30-day spot volume,"$50,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+375,Poloniex,Poloniex Spot Fees by VIP Level,VIP 9,TRX + HTX balance,"$9,000,000",https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+376,Poloniex,Poloniex Spot Fees by VIP Level,VIP 9,Maker / taker,-0.0050% / 0.1000%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+377,Poloniex,Poloniex Spot Fees by VIP Level,VIP 9,With TRX or HTX deduction,-0.0050% / 0.0700%,https://www.poloniex.com/fee/spot,2026-12-01,https://cryptsy.com/poloniex-fees/
+378,Poloniex,Poloniex Futures Fees,VIP 0,Maker,0.0200%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+379,Poloniex,Poloniex Futures Fees,VIP 0,Taker,0.0600%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+380,Poloniex,Poloniex Futures Fees,VIP 1,Maker,0.0180%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+381,Poloniex,Poloniex Futures Fees,VIP 1,Taker,0.0550%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+382,Poloniex,Poloniex Futures Fees,VIP 2,Maker,0.0160%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+383,Poloniex,Poloniex Futures Fees,VIP 2,Taker,0.0500%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+384,Poloniex,Poloniex Futures Fees,VIP 3,Maker,0.0140%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+385,Poloniex,Poloniex Futures Fees,VIP 3,Taker,0.0450%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+386,Poloniex,Poloniex Futures Fees,VIP 4,Maker,0.0120%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+387,Poloniex,Poloniex Futures Fees,VIP 4,Taker,0.0400%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+388,Poloniex,Poloniex Futures Fees,VIP 5,Maker,0.0100%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+389,Poloniex,Poloniex Futures Fees,VIP 5,Taker,0.0350%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+390,Poloniex,Poloniex Futures Fees,VIP 6,Maker,0.0080%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+391,Poloniex,Poloniex Futures Fees,VIP 6,Taker,0.0300%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+392,Poloniex,Poloniex Futures Fees,VIP 7,Maker,0.0050%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+393,Poloniex,Poloniex Futures Fees,VIP 7,Taker,0.0250%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+394,Poloniex,Poloniex Futures Fees,VIP 8,Maker,0.0030%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+395,Poloniex,Poloniex Futures Fees,VIP 8,Taker,0.0230%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+396,Poloniex,Poloniex Futures Fees,VIP 9,Maker,0.0000%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
+397,Poloniex,Poloniex Futures Fees,VIP 9,Taker,0.0210%,https://www.poloniex.com/fee/futures,2026-12-01,https://cryptsy.com/poloniex-fees/
