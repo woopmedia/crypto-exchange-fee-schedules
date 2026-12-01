@@ -1,11 +1,23 @@
-# Crypto Exchange Fee Schedules, December 2026
+---
+license: cc-by-4.0
+pretty_name: Crypto Exchange Fee Schedules
+language:
+- en
+tags:
+- cryptocurrency
+- exchange-fees
+size_categories:
+- n<1K
+---
 
-Published fees of 14 crypto exchanges in one long table: trading fees by tier, deposit, withdrawal and other fees. Every value was checked against the exchange's own fee page on 1 December 2026.
+# Crypto Exchange Fee Schedules
+
+Published fees of 14 crypto exchanges in one long table: trading fees by tier, deposit, withdrawal and other fees. This version: 1 December 2026. Every value was checked against the exchange's own fee page on that date.
 
 Exchanges: Binance.US, Bitfinex, Bitget, Bitrue, Coinbase, Crypto.com, eToro, Gemini, HTX, Kraken, KuCoin, MEXC, OKX, Poloniex.
 
 ## File
-`crypto-exchange-fee-schedules-2026-12-01.csv`, 298 rows, one row per published fee value.
+`crypto-exchange-fee-schedules-2026-12-01.csv`, 301 rows, one row per published fee value.
 
 | Column | Meaning |
 |---|---|
@@ -29,7 +41,7 @@ Exchanges: Binance.US, Bitfinex, Bitget, Bitrue, Coinbase, Crypto.com, eToro, Ge
 - Fees change often; this is a snapshot dated 1 December 2026.
 - Gate.io is not included: its fee page redirects to the Gate UK schedule.
 - Coinbase has only 2 rows: most of its fee pages need a login.
-- Crypto.com has only 2 rows (ACH): its other values were checked against the Crypto.com Exchange schedule, while the source page covers the Crypto.com App, so they were left out.
+- Crypto.com values are for the Crypto.com App (app.mona.co fee schedule), not the Crypto.com Exchange. App fees that differ by region are left out.
 - Values are kept as published text, not converted to numbers.
 - Region: pages were read from Europe; some exchanges show regional editions (OKX was read from its en-gb edition).
 
