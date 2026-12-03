@@ -1,16 +1,17 @@
 row_id,exchange,section,item,measure,value,exchange_source_url,verified_on,cryptsy_page
-1,Binance.US,Trading Fee Summary,"Maker fee (Tier 0 pairs, e.g. BTC/USD, ETH/USD)",Amount,0%,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-2,Binance.US,Trading Fee Summary,Taker fee (Tier 0 pairs),Amount,0.01%,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-3,Binance.US,Trading Fee Summary,Maker/taker fee (Tier I pairs),Amount,"Volume-based, tiered by 30-day volume",https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-4,Binance.US,Trading Fee Summary,BNB payment discount,Amount,5% off trading fees,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-5,Binance.US,Trading Fee Summary,Subscription or minimum volume required,Amount,None,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-6,Binance.US,Deposit and Withdrawal Fee Summary,ACH deposit,Amount,Free,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-7,Binance.US,Deposit and Withdrawal Fee Summary,ACH withdrawal,Amount,Free,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-8,Binance.US,Deposit and Withdrawal Fee Summary,Wire deposit,Amount,$0 (your bank may charge its own fee),https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-9,Binance.US,Deposit and Withdrawal Fee Summary,Wire withdrawal,Amount,"$25 flat, plus any fee your own bank charges",https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-10,Binance.US,Deposit and Withdrawal Fee Summary,Debit/credit card deposit,Amount,3.99%,https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-11,Binance.US,Deposit and Withdrawal Fee Summary,Crypto deposit,Amount,Free (network fee only),https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
-13,Binance.US,Deposit and Withdrawal Fee Summary,ETH/ERC-20 withdrawal,Amount,"Dynamic, tied to live network gas costs",https://www.binance.us/fees,2026-12-01,https://cryptsy.com/binance-us-fees/
+1,Binance.US,Trading Fee Summary,Maker fee (Tier 0 pair: BNB/USD only),Amount,0%,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+2,Binance.US,Trading Fee Summary,Taker fee (Tier 0 pair: BNB/USD only),Amount,0.01%,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+3,Binance.US,Trading Fee Summary,Taker fee step-down (all other pairs),Amount,0.01% taker once 30-day trading volume is $500M or more,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+4,Binance.US,Trading Fee Summary,BNB payment discount,Amount,5% off trading fees,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+5,Binance.US,Trading Fee Summary,Subscription or minimum volume required,Amount,None,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+398,Binance.US,Trading Fee Summary,"Maker/taker fee (all other pairs, Tier I)",Amount,0% maker / 0.02% taker,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+6,Binance.US,Deposit and Withdrawal Fee Summary,ACH deposit,Amount,Free,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+7,Binance.US,Deposit and Withdrawal Fee Summary,ACH withdrawal,Amount,Free,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+8,Binance.US,Deposit and Withdrawal Fee Summary,Wire deposit,Amount,$0 (your bank may charge its own fee),https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+9,Binance.US,Deposit and Withdrawal Fee Summary,Wire withdrawal,Amount,"$25 flat, plus any fee your own bank charges",https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+10,Binance.US,Deposit and Withdrawal Fee Summary,Debit/credit card deposit,Amount,3.99%,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+11,Binance.US,Deposit and Withdrawal Fee Summary,Crypto deposit,Amount,Free,https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
+13,Binance.US,Deposit and Withdrawal Fee Summary,ETH/ERC-20 withdrawal,Amount,"Dynamic, shown before each withdrawal (model includes estimated gas costs)",https://www.binance.us/fees,2026-12-03,https://cryptsy.com/binance-us-fees/
 14,Bitfinex,How Bitfinex’s Trading Fees Work,Spot trading,Maker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
 15,Bitfinex,How Bitfinex’s Trading Fees Work,Spot trading,Taker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/
 16,Bitfinex,How Bitfinex’s Trading Fees Work,Margin trading,Maker Fee,0%,https://www.bitfinex.com/fees/,2026-12-01,https://cryptsy.com/bitfinex-fees/

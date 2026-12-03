@@ -12,12 +12,12 @@ size_categories:
 
 # Crypto Exchange Fee Schedules
 
-Published fees of 14 crypto exchanges in one long table: trading fees by tier, deposit, withdrawal and other fees. This version: 1 December 2026. Every value was checked against the exchange's own fee page on that date.
+Published fees of 14 crypto exchanges in one long table: trading fees by tier, deposit, withdrawal and other fees. This version: 3 December 2026. Every value was checked against the exchange's own fee page, and the column verified_on gives the date of that check: the Binance.US rows were checked on 3 December 2026, the other exchanges on 1 December 2026.
 
 Exchanges: Binance.US, Bitfinex, Bitget, Bitrue, Coinbase, Crypto.com, eToro, Gemini, HTX, Kraken, KuCoin, MEXC, OKX, Poloniex.
 
 ## File
-`crypto-exchange-fee-schedules-2026-12-01.csv`, 301 rows, one row per published fee value.
+`crypto-exchange-fee-schedules-2026-12-03.csv`, 302 rows, one row per published fee value.
 
 | Column | Meaning |
 |---|---|
@@ -38,7 +38,7 @@ Exchanges: Binance.US, Bitfinex, Bitget, Bitrue, Coinbase, Crypto.com, eToro, Ge
 4. All corrections and a random sample of 40 confirmed rows were then re-checked by a second pass: no value was found wrong.
 
 ## Limits
-- Fees change often; this is a snapshot dated 1 December 2026.
+- Fees change often; this is a snapshot taken on 1 and 3 December 2026.
 - Gate.io is not included: its fee page redirects to the Gate UK schedule.
 - Coinbase has only 2 rows: most of its fee pages need a login.
 - Crypto.com values are for the Crypto.com App (app.mona.co fee schedule), not the Crypto.com Exchange. App fees that differ by region are left out.
@@ -50,3 +50,6 @@ CC BY 4.0. Creator: Cryptsy. Source page: https://cryptsy.com/ (exchange fee pag
 
 ## Updates
 New versions are published as the fees change. Each version is dated in its file name.
+
+## Changelog
+v3: Binance.US Tier 0 corrected to BNB/USD only
